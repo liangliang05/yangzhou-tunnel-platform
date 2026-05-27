@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50" width="100" height="50">
+  <!-- 车身底盘 -->
+  <rect x="5" y="32" width="90" height="8" rx="2" fill="#666"/>
+  <!-- 驾驶室 -->
+  <rect x="5" y="12" width="28" height="22" rx="4" fill="#FF8C00"/>
+  <!-- 车窗 -->
+  <rect x="9" y="15" width="12" height="8" rx="2" fill="#87CEEB"/>
+  <!-- 车厢/货斗 -->
+  <rect x="35" y="14" width="58" height="20" rx="3" fill="#FF8C00"/>
+  <!-- 工具箱细节 -->
+  <rect x="38" y="17" width="15" height="14" rx="2" fill="#FFA500"/>
+  <rect x="56" y="17" width="15" height="14" rx="2" fill="#FFA500"/>
+  <rect x="74" y="17" width="15" height="14" rx="2" fill="#FFA500"/>
+  <!-- 车轮 -->
+  <circle cx="18" cy="40" r="7" fill="#333"/>
+  <circle cx="18" cy="40" r="3" fill="#666"/>
+  <circle cx="82" cy="40" r="7" fill="#333"/>
+  <circle cx="82" cy="40" r="3" fill="#666"/>
+  <!-- 维修标志 -->
+  <text x="64" y="28" font-size="10" fill="#FFF" text-anchor="middle" font-weight="bold">维</text>
+</svg>
